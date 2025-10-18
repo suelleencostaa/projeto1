@@ -76,7 +76,7 @@ public class GerenciadorEventosConsole {
         public String getCidade() { return cidade; }
     }
 
-    private static final String ARQUIVO = "meus_eventos.data";
+    private static final String ARQUIVO = "events.data";
     private static List<EventoInfo> listaEventos = new ArrayList<>();
     private static UsuarioInfo usuarioAtual;
     private static Scanner scanner = new Scanner(System.in);
